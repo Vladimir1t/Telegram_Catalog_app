@@ -4,6 +4,10 @@
 
 Приложение для Telegram. Включает в себя умный поиск по категорям и ключевым словам, рекомендательную систему, а также удобный интерфейс.
 
+[![Architecture diagram of vladimir1t/telegram_catalog_app](https://gitdiagram.com/vladimir1t/telegram_catalog_app/diagram.png)](https://gitdiagram.com/vladimir1t/telegram_catalog_app?utm_source=readme&utm_medium=picture)
+
+[![Architecture diagram of vladimir1t/telegram_catalog_app](https://gitdiagram.com/vladimir1t/telegram_catalog_app/diagram.png)](https://gitdiagram.com/vladimir1t/telegram_catalog_app?utm_source=readme&utm_medium=picture)
+
 ## Видео демонстрация работы приложения
 
 <div align="center">
